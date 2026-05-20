@@ -1,0 +1,2 @@
+# scotch
+personal learning
